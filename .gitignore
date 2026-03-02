@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Variable files
+terraform.tfvars
+*.tfvars
+*.tfvars.json
+
+# IDE
+.vscode/
